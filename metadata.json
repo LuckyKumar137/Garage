@@ -1,0 +1,6 @@
+{
+  "name": "Apex AutoCare",
+  "description": "Apex AutoCare – Expert Care. Every Mile. Modern automobile garage and car service center showcase website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
